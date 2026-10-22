@@ -240,6 +240,27 @@ DukeMTMC-reID-attribute dataset. https://github.com/hyk1996/Person-Attribute-Rec
 ### Year-2026 
 
 
+* [arXiv:2606.21200 [cs.CV]] **Real-time pedestrian attribute recognition with YOLOv8 and ResNet18**,
+  Houssam El Mir 
+  [[Paper](https://arxiv.org/abs/2606.21200)]
+   
+* [arXiv:2606.14770 [cs.CV]] **An Empirical Analysis of Optimization Dynamics and Sparsity Boundaries in Large-Scale Pedestrian Attribute Recognition**,
+  Houssam El Mir
+  [[Paper](https://arxiv.org/abs/2606.14770)]
+  
+* [arXiv:2606.06020 [cs.CV]] **ReSAGE-PAR: Representational Similarity Assessment for Generative Expansion in Pedestrian Attribute Recognition**,
+  Pablo Ayuso-Albizu, Pablo Carballeira, Juan C. SanMiguel, Paula Moral
+  [[Paper](https://arxiv.org/abs/2606.06020)]
+  [[Code](http://www-vpu.eps.uam.es/publications/ReSAGE-PAR)]
+  
+* [arXiv:2604.26873 [cs.CV]] **Uncertainty-Aware Pedestrian Attribute Recognition via Evidential Deep Learning**,
+  Zhuofan Lou, Shihang Zhang, Fangle Zhu, Shengjie Ye, Pingyu Wang
+  [[Paper](https://arxiv.org/abs/2604.26873)]
+  
+* [arXiv:2508.01389 [cs.CV]] **Open-Attribute Person Retrieval: Finding People Through Distinctive and Novel Attributes**, 
+  Minjeong Park, Hongbeen Park, Sangwon Lee, Jinkyu Kim
+  [[Paper](https://arxiv.org/abs/2508.01389)]
+
 * J. Wu et al., "**FreqMamba: Frequency Enhancement and Mamba-Driven Representation Learning for Pedestrian Attribute Recognition**," in IEEE Transactions on Circuits and Systems for Video Technology, doi: 10.1109/TCSVT.2026.3702340.
   [[Paper](https://ieeexplore.ieee.org/abstract/document/11557383)]
   
@@ -260,6 +281,14 @@ DukeMTMC-reID-attribute dataset. https://github.com/hyk1996/Person-Attribute-Rec
 
 ### Year-2025 
 
+
+* [arXiv:2509.02161 [cs.CV]] **Enhancing Zero-Shot Pedestrian Attribute Recognition with Synthetic Data Generation: A Comparative Study with Image-To-Image Diffusion Models**,
+  Pablo Ayuso-Albizu, Juan C. SanMiguel, Pablo Carballeira
+  [[Paper](https://arxiv.org/abs/2509.02161)]  
+  
+* **A Data-Centric Approach to Pedestrian Attribute Recognition: Synthetic Augmentation via Prompt-driven Diffusion Models**,
+  Alejandro Alonso, Sawaiz A. Chaudhry, Juan C. SanMiguel, Álvaro García-Martín, Pablo Ayuso-Albizu, Pablo Carballeira
+  [[Paper](https://arxiv.org/abs/2509.02099)]
 
 * **VLM-PAR: A Vision Language Model for Pedestrian Attribute Recognition**,
   Abdellah Zakaria Sellam, Salah Eddine Bekhouche, Fadi Dornaika, Cosimo Distante, Abdenour Hadid
