@@ -240,6 +240,8 @@ DukeMTMC-reID-attribute dataset. https://github.com/hyk1996/Person-Attribute-Rec
 ### Year-2026 
 
 
+* **Rethinking Mean Accuracy Comparisons in Pedestrian Attribute Recognition**, ICLR 2027, [[Paper](https://openreview.net/forum?id=5VThYiZrua)] 
+
 * [arXiv:2606.21200 [cs.CV]] **Real-time pedestrian attribute recognition with YOLOv8 and ResNet18**,
   Houssam El Mir 
   [[Paper](https://arxiv.org/abs/2606.21200)]
